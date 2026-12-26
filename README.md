@@ -1,3 +1,5 @@
+Live: https://farheen244.github.io/azure-services-quiz/
+
 # Azure Services Quiz
 
 By Farheen Parveen, Azure Cloud & DevOps Engineer (AZ-104).
